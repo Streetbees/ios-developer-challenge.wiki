@@ -1,4 +1,3 @@
-#Streetbees lead iOS developer role description
 
 We turn complex data problems into bite-size questions that anyone on the street can answer – via our mobile app. The simpler our community interface is the more people can join our intelligence revolution.
 
