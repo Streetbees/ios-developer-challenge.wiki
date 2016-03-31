@@ -1,1 +1,3 @@
-Welcome to the lead-ios-developer wiki!
+- [Role description](https://github.com/Streetbees/lead-ios-developer/wiki/Role-description)
+- [Requirements](https://github.com/Streetbees/lead-ios-developer/wiki/Requirements)
+- [Benefits](https://github.com/Streetbees/lead-ios-developer/wiki/Benefits)
